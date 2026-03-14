@@ -1,0 +1,10 @@
+name = "paper-search-worker"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+GITHUB_USERNAME = "Arthur-Kikland"
+
+[[kv_namespaces]]
+binding = "PAPERS_CACHE"
+id = "papers_cache_namespace"
